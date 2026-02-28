@@ -1,0 +1,28 @@
+{
+  "apps": [
+    {
+      "name": "telinfy-mcp-host",
+
+      "script": "./startup.sh",
+      "cwd": "/root/mcp_testing",
+      "interpreter": "bash",
+
+      "autorestart": true,
+
+      "max_restarts": 10,
+      "restart_delay": 5000,
+      "min_uptime": "30s",
+
+      "exp_backoff_restart_delay": 100,
+
+      "watch": false,
+
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+      },
+
+      "out_file": "/var/log/telinfy/mcp-out.log",
+      "error_file": "/var/log/telinfy/mcp-error.log",
+    }
+  ]
+}

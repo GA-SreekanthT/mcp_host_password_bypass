@@ -1,0 +1,8 @@
+fastapi==0.118.0
+pydantic==2.11.9
+httpx==0.28.1
+langchain-core==0.2.41
+mcp==1.16.0
+httpx-sse==0.4.0
+python-dotenv==1.1.1
+uvicorn==0.37.0
